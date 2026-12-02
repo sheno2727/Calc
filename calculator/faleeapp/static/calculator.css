@@ -1,0 +1,22 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.man {
+    
+    border: solid rgb(249, 87, 190);
+    border-width: 10px;
+    border-radius:250px;
+    padding: 50px;
+    width: 150px;
+    font-size:10px;
+    text-align: center;
+    background-color: rgb(8, 8, 7);
+    
+     
+
+
+}
