@@ -33,6 +33,7 @@ Publish the website in Localhost.
         <link href="calculator.css" rel="stylesheet">
     </head>
     <body>
+        <h1> Sheno P(26004112) <h1>
         <div class="man">
             <input type="text" id="t5" disabled>
             <br></br>
@@ -101,7 +102,7 @@ body{
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot (44).png>)
+![alt text](<Screenshot (46).png>)
 ## RESULT:
 The program for designing a standard calculator using HTML, CSS and JavaScript is executed successfully.
  
